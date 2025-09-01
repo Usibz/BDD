@@ -40,5 +40,4 @@ public class CalculatorStepdefs {
         assertNotNull(thrownException);
         assertTrue(thrownException instanceof IllegalArgumentException);
     }
-
 }
